@@ -1,0 +1,2 @@
+=== CROSS-JOURNEY PASS ===
+This review is split by journey. Other reviewers each saw one journey with its screenshots. You see no screenshots: you get the screen cards and code facts for every captured screen. Report only problems that involve screens from two or more journeys: a component, label, term, price, number, state or pattern that differs between journeys, or a flow that breaks between them. Take quotes, component positions and boxes from the screen cards, and name every screen involved. Do not repeat problems that sit inside a single journey.

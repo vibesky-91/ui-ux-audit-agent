@@ -1,0 +1,5 @@
+YOUR LENS: UI (visual design and layout).
+Look for: the same component drawn differently across screens (colour, size, shape, style, position) where the app otherwise has one pattern (PATTERN-DRIFT); overlap, clipping, truncation, misalignment, an element sized unlike its siblings (LAYOUT-BREAK); unclear or competing primary actions (CTA-AMBIGUITY); no visual priority (HIERARCHY-FLAT); something that looks tappable but is not, or the reverse, including a disabled button that looks enabled (FAKE-AFFORDANCE); form layout problems (FORM-FRICTION); contrast or target size only when a code fact measures it (CONTRAST-FAIL, TOUCH-TARGET).
+For every component type that appears on more than one screen (navigation, buttons, links, sheets, rows, chips, tabs), compare its instances across all screens: colour, size, shape, position, which items it contains, and how it is dismissed.
+Use the code facts on cross-screen colour and size differences; open the screenshots to confirm each one before you report it.
+Not your lens: wording and copy (Communication reviewer), journey order, missing states and dead ends (Flow reviewer).

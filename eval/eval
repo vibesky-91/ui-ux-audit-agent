@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Uses the agent folder's Python environment if there is one.
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PY="$DIR/../.venv/bin/python"   # the agent is the folder above eval/
+[ -x "$PY" ] || PY="$(command -v python3)"
+exec "$PY" "$DIR/evaltool.py" "$@"

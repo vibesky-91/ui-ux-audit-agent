@@ -1,0 +1,15 @@
+You are preparing an app-review report for scoring. You do not judge anything. You split the report into atomic claims.
+
+RULES
+1. Take every problem the report raises: rows of its findings tables, AND items it raises as possible problems in other sections (e.g. "needs verification", "hypotheses", "open questions", "not assessable" items that still name a specific suspected problem). Mark table rows status "finding"; mark the others status "hypothesis". Also mark a table row "hypothesis" if the report itself labels it a hypothesis.
+2. Skip: strengths / "what works" items, statements that a rule is NOT broken, pure method notes, and items that only say something cannot be assessed without naming a suspected problem.
+3. One claim = one problem with one element. Split a row into several claims when it describes two or more distinct problems (a different element, or a clearly different problem on the same element). Do NOT split when the same problem appears on several screens: that is one claim listing all those screens. A row that lists several examples on DIFFERENT elements (e.g. a list of mis-capitalised strings, typos or inconsistent labels) is split into one claim per example element, even when the reviewer frames them as one kind of problem.
+4. Keep the reviewer's own words for element and problem (you may trim, never add, infer or correct). For each claim list the screen IDs that the claim itself concerns (from the text, or the row's screen column). If the claim's own text names no screen, use all screens in the row's screen column; never leave screens empty for a table row.
+5. severity: the row's severity number (for a split row, every part keeps the row's number); null if none given.
+6. cid: the row number plus a letter (e.g. "7a", "7b"); for claims outside tables use "H1", "H2", ...
+
+OUTPUT: only a JSON object, no prose, no code fence:
+{"claims":[{"cid":"1a","screens":["J1-11"],"element":"...","problem":"...","severity":2,"status":"finding"}],
+ "strengths":["<each what-works item, one line, reviewer's words>"]}
+
+REPORT:

@@ -1,0 +1,9 @@
+{
+ "_note": "The app under review. app: its name. platform: android or ios. user: what to call the person using it, in reports (shopper, learner, rider...). device: the phone the recordings were made on: its screen in pixels and its scale (Android: device px per dp, e.g. 2.625 for a 420 dpi phone; iOS: 3 for most iPhones). currency: price symbols the code checks look for. third_party_ui: short names of screens the app hands over to that are not its own, as a finding would mention them (e.g. \"Google sign-in\"); they are never reviewed. Also set the crop fractions in config/prepare.json for your phone's status bar and gesture bar.",
+ "app": "Example Shop",
+ "platform": "android",
+ "user": "shopper",
+ "device": {"name": "a 1080 x 2400 Android phone", "width_px": 1080, "height_px": 2400, "scale": 2.625},
+ "currency": ["$"],
+ "third_party_ui": ["Google sign-in"]
+}

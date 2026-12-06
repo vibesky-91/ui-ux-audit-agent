@@ -1,0 +1,2 @@
+=== SCOPE OF THIS CALL ===
+This review is split by journey because all screenshots do not fit in one request. This call covers journey {journey} only: its {n} screenshots and screen cards are attached, with the code facts for those screens. The screen list shows every captured screen of the app for context; screens from the other journeys are reviewed in separate calls and in a cross-journey pass. Report problems only on the attached screens. Do not report a screen of another journey as missing.

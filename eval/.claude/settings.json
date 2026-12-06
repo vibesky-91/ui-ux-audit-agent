@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "ask": ["Bash(./eval run *)"],
+    "deny": ["Read(./key/**)", "Read(./rulings/**)", "Read(./reference/**)", "Read(**/*.mp4)", "Read(**/*.mov)"]
+  }
+}

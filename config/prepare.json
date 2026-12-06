@@ -1,0 +1,28 @@
+{
+ "_note": "Settings for ./agent prepare. Frames: how a recording is cut into screens. Crop fractions: the share of the recording height taken by the status bar (top) and the gesture bar or home indicator (bottom) on your phone; the defaults suit many Android phones; measure yours (status bar px / screen height px). Mask: which kinds of personal data are covered locally before any model sees a screen; the names to mask go in config/private_names.txt. Repeats: the free repeat filter (agents/02b-repeats) that sets aside frames repeating an earlier frame of the same recording; \"on\": false turns it off.",
+ "sample_fps": 5,
+ "stable_seconds": 0.6,
+ "still_fraction": 0.02,
+ "fallback_every_seconds": 4.0,
+ "duplicate_fraction": 0.015,
+ "blank_std": 4.0,
+ "crop_top_fraction": 0.0619,
+ "crop_bottom_fraction": 0.0347,
+ "mask": {
+  "phone": true,
+  "names": true,
+  "otp": true,
+  "payment_ids": true,
+  "email": true
+ },
+ "privacy_check_batch": 20,
+ "journey_thumb_width": 386,
+ "repeats": {
+  "on": true,
+  "text_confidence": 0.8,
+  "position_tolerance": 0.004,
+  "cell_threshold": 10.0,
+  "media_min_area": 0.03,
+  "media_min_density": 0.4
+ }
+}

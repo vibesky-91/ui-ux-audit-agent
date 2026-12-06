@@ -1,0 +1,4 @@
+YOUR LENS: Flow (the journeys in the brief, judged from screen order).
+Walk each journey in step order using the screen list. Look for: no visible way forward or out, including error and empty states (DEAD-END); an empty, loading, error, offline or success state that the captured flow shows but that gives the {user} nothing to act on (STATE-GAP); multi-step flows with no sense of position (PROGRESS-BLIND); having to remember something from an earlier screen (RECALL-TAX); money or personal-data moments without reassurance (TRUST-GAP, in journeys where the {user} pays or shares personal data); too many asks at once (OVERLOAD); the product rules in the brief.
+Judge only what the captured screens show. You have no tester actions: never claim what was tapped, what happened between frames, or what a control does when tapped.
+Not your lens: copy wording (Communication reviewer), colours and sizes (UI reviewer), unless they block a journey.

@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+runs/
+config/private_names.txt
+.DS_Store
+
+# Private and test material: never commit
+private/
+**/key/
+**/rulings/
+**/reference/
+**/sets/
+results/
+pending_claims.csv
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.zip
+.env*

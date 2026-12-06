@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./agent check-setup)",
+      "Bash(./agent estimate *)",
+      "Bash(./agent approve *)",
+      "Bash(./agent publish *)",
+      "Bash(./agent help)"
+    ],
+    "ask": [
+      "Bash(./agent prepare *)",
+      "Bash(./agent review *)",
+      "Bash(./agent check-setup --probe)",
+      "Bash(git push*)"
+    ],
+    "deny": [
+      "Read(**/*.mp4)",
+      "Read(**/*.mov)",
+      "Read(**/*.mkv)",
+      "Read(**/*.webm)",
+      "Read(./config/private_names.txt)",
+      "Read(eval/key/**)",
+      "Read(eval/rulings/**)",
+      "Read(eval/reference/**)"
+    ]
+  }
+}
